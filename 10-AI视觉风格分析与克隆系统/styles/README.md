@@ -24,6 +24,13 @@
   - 版本：1.0.0
   - 关键词：复古绘本、手绘墨线、有机造型、装饰纹样、纸张颗粒、奇幻叙事
 
+- [FGKL-STYLE-002｜复古新艺术装饰性粉彩纸本插画风格](illustration/FGKL-STYLE-002/README.md)
+  - [![风格预览：白色泰迪犬](illustration/FGKL-STYLE-002/white-teddy-dog-art-nouveau-preview.webp)](illustration/FGKL-STYLE-002/README.md)
+  - 状态：draft
+  - 版本：1.0.0
+  - 关联分析编号：STYLE-AN-002
+  - 关键词：新艺术装饰、植物卷藤、中心剪影、深色负形、粉彩、纸本颗粒
+
 ## 分类原则
 
 1. 分类依据是主要视觉媒介/交付形态，不是单一色彩、情绪或题材。

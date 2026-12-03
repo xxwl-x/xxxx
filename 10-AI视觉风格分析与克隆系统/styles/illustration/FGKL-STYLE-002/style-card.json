@@ -1,0 +1,337 @@
+{
+  "metadata": {
+    "style_id": "FGKL-STYLE-002",
+    "conversation_style_id": "STYLE-AN-002",
+    "name": "复古新艺术装饰性粉彩纸本插画",
+    "english_name": "Vintage Art Nouveau Pastel Paper Illustration",
+    "category": "illustration",
+    "category_name": "插画类",
+    "version": "1.0.0",
+    "status": "draft",
+    "created_at": "2026-12-03",
+    "updated_at": "2026-12-03",
+    "owner": "user",
+    "asset_path": "styles/illustration/FGKL-STYLE-002/",
+    "source_refs": [
+      {
+        "source": "用户于2026-12-03提供的装饰性人物插画参考图",
+        "rights_status": "user_provided_author_and_license_unverified",
+        "archived": false,
+        "notes": "仅保存文字分析，不复制上传原始参考图。"
+      }
+    ],
+    "generated_samples": [
+      {
+        "role": "theme_transfer",
+        "theme": "白色泰迪犬",
+        "path": "white-teddy-dog-art-nouveau-preview.webp",
+        "origin": "AI generated in ChatGPT conversation on 2026-12-03",
+        "preview_size": [
+          240,
+          336
+        ],
+        "full_image_size": [
+          1060,
+          1484
+        ],
+        "validation": "not_scored"
+      }
+    ],
+    "confidence": "provisional_single_reference"
+  },
+  "style_identity": {
+    "core": [
+      "Art Nouveau inspired ornamental curves",
+      "central paper-white silhouette",
+      "large dark oval or arch-shaped negative-space field",
+      "near-symmetrical botanical ornamental frame",
+      "muted pastel floral motifs",
+      "fine looping vine lines",
+      "matte paper grain and powdery texture",
+      "flat two-dimensional visual space"
+    ],
+    "summary": "以新艺术装饰曲线与植物纹样为视觉语言，采用中心主体、深色椭圆负形场和外围近似对称装饰边框；纸白剪影与低饱和粉彩形成清晰层级，辅以细线回环和细密纸本颗粒。"
+  },
+  "global_controls": {
+    "composition": "中心主体—深色负形场—外围装饰框架",
+    "aspect_ratio_default": "5:7",
+    "symmetry": "近似对称，允许自然变化",
+    "lighting": "弱光影，避免三维高光",
+    "space": "二维平面，以正负形和遮挡组织",
+    "mood": [
+      "优雅",
+      "静谧",
+      "梦幻",
+      "古典",
+      "精致"
+    ],
+    "detail_density": {
+      "subject": "low",
+      "near_subject": "medium_low",
+      "border": "medium_high",
+      "intersections": "selectively_high"
+    }
+  },
+  "visual_systems": {
+    "composition": {
+      "observed": "纵向画幅，中央深色椭圆/拱形场域，主体居中，外围装饰近似对称环绕",
+      "invariants": [
+        "central_subject",
+        "dark_negative_space",
+        "ornamental_border"
+      ],
+      "variables": [
+        "subject_position",
+        "oval_scale",
+        "aspect_ratio",
+        "ornament_spacing"
+      ]
+    },
+    "subject": {
+      "observed": "纸白色大面积剪影，外轮廓清晰，内部浅色细节克制",
+      "invariants": [
+        "recognizable_silhouette",
+        "low_internal_detail"
+      ],
+      "variables": [
+        "subject",
+        "pose",
+        "proportion",
+        "contour_complexity"
+      ]
+    },
+    "shape": {
+      "observed": "椭圆/拱形大形，花瓣、叶片和藤蔓采用有机曲线",
+      "invariants": [
+        "organic_curves",
+        "large_medium_small_shape_hierarchy"
+      ],
+      "variables": [
+        "theme_geometry",
+        "motif_shape"
+      ]
+    },
+    "line": {
+      "observed": "浅色细线、柔和低对比、连续卷曲线条",
+      "invariants": [
+        "thin_lines",
+        "low_contrast",
+        "flowing_curves"
+      ],
+      "variables": [
+        "line_color",
+        "line_density"
+      ]
+    },
+    "color": {
+      "observed": "深蓝灰、纸白、雾粉、淡蓝、柔绿、浅黄绿",
+      "approximate_palette": {
+        "dark_field": "#566373",
+        "paper_white": "#FDFDFD",
+        "subject_white": "#FEFEFE",
+        "blush_pink": "#F6C2DA",
+        "pale_blue": "#B4C8EB",
+        "sage_green": "#B7D3BA",
+        "pale_yellow_green": "#F9FBED",
+        "warm_off_white": "#EEECE5"
+      },
+      "invariants": [
+        "dark_light_hierarchy",
+        "muted_pastel_relationship"
+      ],
+      "variables": [
+        "accent_hues",
+        "color_area_ratio",
+        "theme_palette"
+      ]
+    },
+    "ornament": {
+      "observed": "花冠、叶片、花苞、卷藤和细线回环，三级纹样",
+      "invariants": [
+        "ornamental_hierarchy",
+        "border_rhythm",
+        "motif_density"
+      ],
+      "variables": [
+        "theme_motifs",
+        "motif_count",
+        "motif_orientation"
+      ]
+    },
+    "texture": {
+      "observed": "深色区域颗粒最明显，彩色区域次之，主体较干净",
+      "invariants": [
+        "matte_surface",
+        "fine_grain",
+        "texture_hierarchy"
+      ],
+      "variables": [
+        "grain_strength",
+        "paper_tone"
+      ]
+    },
+    "lighting": {
+      "observed": "无明显真实光源和强投影",
+      "invariants": [
+        "flat_lighting",
+        "minimal_shadow"
+      ],
+      "variables": [
+        "subtle_shading"
+      ]
+    },
+    "space": {
+      "observed": "平面空间，中心场域与外围装饰通过边界、遮挡和留白组织",
+      "invariants": [
+        "two_dimensionality",
+        "clear_negative_space"
+      ],
+      "variables": [
+        "overlap",
+        "border_depth"
+      ]
+    },
+    "narrative": {
+      "observed": "先读中心主体，再读主体动态，最后沿外围装饰阅读",
+      "invariants": [
+        "central_focus",
+        "peripheral_support"
+      ],
+      "variables": [
+        "subject_action",
+        "reading_path"
+      ]
+    },
+    "density": {
+      "observed": "主体低密度，外围中高密度",
+      "invariants": [
+        "subject_breathing_room",
+        "border_density"
+      ],
+      "variables": [
+        "ornament_density"
+      ]
+    },
+    "material": {
+      "observed": "哑光、细颗粒、柔和边缘",
+      "inferred_appearance": [
+        "pastel_paper",
+        "colored_pencil_like_detail",
+        "printed_grain"
+      ],
+      "invariants": [
+        "matte_paper_appearance"
+      ],
+      "variables": [
+        "grain_scale",
+        "edge_softness"
+      ]
+    },
+    "mood": {
+      "observed": "柔和粉彩、轻柔线条、古典装饰边框",
+      "invariants": [
+        "elegant",
+        "dreamlike",
+        "ornamental"
+      ],
+      "variables": [
+        "theme_emotion_intensity"
+      ]
+    },
+    "typography": {
+      "status": "not_observed",
+      "rules": "参考图无可分析文字；如需文字需单独建立排版系统。"
+    }
+  },
+  "invariants": [
+    "central subject with readable silhouette",
+    "dark oval or arch negative-space field",
+    "near-symmetrical ornamental frame",
+    "thin flowing low-contrast lines",
+    "muted pastel color hierarchy",
+    "matte fine-grain paper texture",
+    "flat spatial organization",
+    "central-to-peripheral reading order"
+  ],
+  "variables": [
+    "theme",
+    "main_subject",
+    "pose",
+    "action",
+    "supporting_objects",
+    "ornamental_motifs",
+    "main_curve",
+    "accent_colors",
+    "aspect_ratio",
+    "text_area",
+    "density",
+    "application_purpose"
+  ],
+  "adaptation": {
+    "rule": "替换主题元素的视觉功能，不机械复制原图物件。",
+    "subject_mapping": "将新主题主体转化为清晰纸白或浅色有机剪影。",
+    "ornament_mapping": "将新主题相关符号映射为大中小三级装饰纹样。",
+    "curve_mapping": "从主题轮廓、动作或辅助元素提取连续引导曲线。",
+    "color_mapping": "保留深色场与浅色主体的明暗关系，主题色作为受控点缀。",
+    "composition_mapping": "根据画幅与主体结构重排中心场域和外围边饰。",
+    "series_consistency": "同系列保持轮廓、纹理、色彩层级和装饰节奏一致。"
+  },
+  "negative_constraints": [
+    "no heavy black outlines",
+    "no strong 3D lighting or photorealism",
+    "no glossy vector finish",
+    "no metallic or plastic material",
+    "no thick oil-paint texture",
+    "no excessive gradients",
+    "no unrelated decorative motifs",
+    "no clutter over the central silhouette",
+    "do not copy the reference subject",
+    "do not mechanically duplicate the reference composition"
+  ],
+  "priorities": [
+    "主题主体准确",
+    "中心主体与深色负形关系",
+    "外围装饰层级",
+    "色彩明暗层级",
+    "线条与纸本颗粒",
+    "局部装饰细节"
+  ],
+  "evidence": {
+    "direct_observations": [
+      "中央深蓝灰色椭圆/拱形场域",
+      "纸白色中心人物剪影",
+      "粉色与淡蓝色花冠",
+      "柔绿色叶片和浅色卷藤",
+      "近似对称的外围装饰框架",
+      "细密纸本颗粒"
+    ],
+    "inferences": [
+      "新艺术装饰曲线语言",
+      "粉彩纸本/粉质印刷的视觉模拟",
+      "中心与外围的双层阅读结构"
+    ],
+    "unverified": [
+      "实际绘画材料",
+      "实际印刷工艺",
+      "原作者和具体历史流派归属"
+    ]
+  },
+  "validation": {
+    "tested_topics": [
+      "白色泰迪犬"
+    ],
+    "tests_completed": 1,
+    "required_distinct_topics": 3,
+    "status": "draft_not_validated",
+    "known_failures": [
+      "尚未完成多主题评分与跨画幅验证"
+    ]
+  },
+  "change_log": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-03",
+      "change": "建立新艺术装饰性粉彩纸本插画风格资产，完成13维分析、风格卡、双语JSON提示词及白色泰迪犬首轮主题迁移记录。"
+    }
+  ]
+}
