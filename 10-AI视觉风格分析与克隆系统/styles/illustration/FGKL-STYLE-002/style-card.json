@@ -35,6 +35,30 @@
           1484
         ],
         "validation": "not_scored"
+      },
+      {
+        "role": "cross_theme_validation",
+        "theme": "白猫",
+        "path": null,
+        "origin": "AI generated in ChatGPT conversation on 2026-12-03",
+        "aspect_ratio": "5:7",
+        "validation": "qualitative_review_only_image_not_committed"
+      },
+      {
+        "role": "cross_theme_validation",
+        "theme": "香水瓶",
+        "path": null,
+        "origin": "AI generated in ChatGPT conversation on 2026-12-03",
+        "aspect_ratio": "5:7",
+        "validation": "qualitative_review_only_image_not_committed"
+      },
+      {
+        "role": "cross_theme_validation",
+        "theme": "灯塔",
+        "path": null,
+        "origin": "AI generated in ChatGPT conversation on 2026-12-03",
+        "aspect_ratio": "5:7",
+        "validation": "qualitative_review_only_image_not_committed"
       }
     ],
     "confidence": "provisional_single_reference"
@@ -318,13 +342,19 @@
   },
   "validation": {
     "tested_topics": [
-      "白色泰迪犬"
+      "白色泰迪犬",
+      "白猫",
+      "香水瓶",
+      "灯塔"
     ],
-    "tests_completed": 1,
+    "tests_completed": 4,
     "required_distinct_topics": 3,
     "status": "draft_not_validated",
     "known_failures": [
-      "尚未完成多主题评分与跨画幅验证"
+      "尚未完成正式量化评分与独立复核",
+      "产品主体内部装饰细节可能过密",
+      "建筑主题中的灯光束与结构线可能削弱二维平面感",
+      "本轮三张跨题材测试图尚未提交为仓库预览文件"
     ]
   },
   "change_log": [
@@ -332,6 +362,11 @@
       "version": "1.0.0",
       "date": "2026-12-03",
       "change": "建立新艺术装饰性粉彩纸本插画风格资产，完成13维分析、风格卡、双语JSON提示词及白色泰迪犬首轮主题迁移记录。"
+    },
+    {
+      "version": "1.0.1",
+      "date": "2026-12-03",
+      "change": "完成白猫、香水瓶、灯塔三个跨题材初测；更新测试主题记录和待修正问题，状态仍为draft。"
     }
   ]
 }
