@@ -1,0 +1,218 @@
+{
+  "style_id": "FGKL-STYLE-001",
+  "version": "1.0.0",
+  "name": "复古奇幻手绘版画童话插画风格",
+  "english_name": "Vintage Whimsical Engraved Storybook Illustration",
+  "category": "illustration",
+  "status": "draft",
+  "evidence_status": "single_reference_provisional",
+  "source_refs": [
+    {
+      "source": "用户在本次对话提供的猫咪茶会插画",
+      "rights_status": "user_provided_author_and_license_unverified",
+      "notes": "用户要求归档；已收录低分辨率分析预览，未上传原尺寸参考图。",
+      "preview_file": "reference-cat-teacup-preview.webp"
+    }
+  ],
+  "summary": "以复古童话叙事为基础，融合深色手绘墨线、有机概括造型、装饰性自然图形、粉彩与自然色组合、平面色块和细腻复古纸张颗粒质感，构成温暖、奇幻、具有叙事性的装饰插画。",
+  "confidence": "medium_low_single_image",
+  "signature_traits": [
+    "深色手绘轮廓及自然线宽变化",
+    "有机概括造型",
+    "平面色块与线描结合",
+    "细腻克制的纸张颗粒",
+    "主题相关的装饰图形",
+    "多层次叙事空间",
+    "温暖奇幻的复古童话语气"
+  ],
+  "composition_rules": {
+    "must_keep": [
+      "清晰主次关系",
+      "叙事性空间层次",
+      "主体与环境具有关系"
+    ],
+    "adaptive": [
+      "主体位置",
+      "前中远景比例",
+      "节点数量",
+      "画幅比例"
+    ],
+    "avoid": [
+      "机械复制参考图布局"
+    ]
+  },
+  "shape_rules": {
+    "must_keep": [
+      "深色手绘轮廓",
+      "自然线宽变化",
+      "有机概括造型"
+    ],
+    "adaptive": [
+      "对象比例",
+      "细节密度",
+      "曲线与直线占比"
+    ]
+  },
+  "color_rules": {
+    "principle": "保持主色、辅助色、强调色和轮廓色的组织关系，具体色相随主题适配",
+    "approximate_reference_palette": [
+      "#F48AAA",
+      "#2B6C4C",
+      "#87AFAE",
+      "#E9E1D2",
+      "#287EB2",
+      "#EFA094",
+      "#423F38",
+      "#DCD9CB"
+    ],
+    "must_keep": [
+      "协调色彩层级",
+      "深色轮廓与色块对比"
+    ],
+    "adaptive": [
+      "具体色相",
+      "面积比例",
+      "冷暖倾向"
+    ]
+  },
+  "texture_rules": {
+    "must_keep": [
+      "细腻纸张颗粒",
+      "手绘线条质感",
+      "局部排线"
+    ],
+    "avoid": [
+      "颗粒遮盖主体",
+      "严重污损",
+      "光滑塑料表面"
+    ]
+  },
+  "ornament_rules": {
+    "must_keep": [
+      "装饰元素与主题相关",
+      "重复但不机械",
+      "与主体造型语言统一"
+    ],
+    "adaptive": [
+      "纹样来源",
+      "符号类型",
+      "装饰密度"
+    ]
+  },
+  "narrative_rules": {
+    "must_keep": [
+      "温暖奇幻的叙事语气",
+      "主体与环境有关系"
+    ],
+    "adaptive": [
+      "人物/对象数量",
+      "动作",
+      "故事情节"
+    ]
+  },
+  "typography_rules": {
+    "status": "not_observed",
+    "notes": "参考图未提供足够文字证据；文字系统需按新项目另行设计。"
+  },
+  "must_keep": [
+    "复古童话叙事语气",
+    "深色手绘轮廓",
+    "有机概括造型",
+    "平面色块与线描结合",
+    "细腻克制的纸张颗粒",
+    "主题相关装饰图形语法",
+    "叙事性空间"
+  ],
+  "recommended": [
+    "柔和粉彩与自然色组合",
+    "前中远景层次",
+    "主体间动作或关系",
+    "局部排线细节"
+  ],
+  "optional": [
+    "粉色天空",
+    "蓝白陶瓷纹样",
+    "猫咪",
+    "茶具",
+    "花园",
+    "云朵",
+    "竖版画幅"
+  ],
+  "avoid": [
+    "photorealism",
+    "3D CGI dominant",
+    "modern flat vector iconography",
+    "glossy plastic texture",
+    "excessive gradients",
+    "excessive distressing",
+    "unrelated motifs",
+    "mechanical reference composition copying",
+    "unwanted original subject transfer"
+  ],
+  "theme_variables": [
+    "main_subject",
+    "action",
+    "environment",
+    "supporting_objects",
+    "theme_specific_symbols",
+    "ornamental_motifs",
+    "narrative_relationship",
+    "palette_hues",
+    "composition",
+    "aspect_ratio",
+    "medium"
+  ],
+  "do_not_copy": [
+    "原图猫咪",
+    "原图茶具",
+    "原图花园",
+    "原图具体角色关系",
+    "原图具体构图"
+  ],
+  "tested_topics": [],
+  "known_failures": [
+    "尚未完成系统性跨主题生成测试"
+  ],
+  "change_log": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-01",
+      "change": "基于单张参考图建立初始风格资产，拆分风格基因与原图题材变量。"
+    }
+  ],
+  "category_name": "插画类",
+  "asset_path": "styles/illustration/FGKL-STYLE-001/",
+  "image_samples": [
+    {
+      "role": "reference",
+      "path": "reference-cat-teacup-preview.webp",
+      "resolution": [
+        240,
+        320
+      ],
+      "full_resolution_archived": false
+    },
+    {
+      "role": "style_clone",
+      "path": "clone-cat-tea-garden-preview.webp",
+      "resolution": [
+        240,
+        320
+      ],
+      "full_resolution_archived": false,
+      "origin": "AI generated",
+      "validation": "unscored"
+    },
+    {
+      "role": "theme_transfer",
+      "path": "migration-rabbit-magic-books-preview.webp",
+      "resolution": [
+        240,
+        320
+      ],
+      "full_resolution_archived": false,
+      "origin": "AI generated",
+      "validation": "unscored"
+    }
+  ]
+}
