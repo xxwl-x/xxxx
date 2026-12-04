@@ -1,0 +1,10 @@
+step_id,process_id,step_label,order_index,source_ref,evidence_status
+P01S01,P01,Picking,1,关系边.csv,原表标签待原图复核
+P01S02,P01,Withering,2,关系边.csv,原表标签待原图复核
+P01S03,P01,Rolling,3,关系边.csv,原表标签待原图复核
+P01S04,P01,Fermentation_and_Drying,4,关系边.csv,原表标签待原图复核
+P01S05,P01,Attracting_and_Packing,5,关系边.csv,原表标签待原图复核
+P02S01,P02,Preheat,1,关系边.csv,原表标签待原图复核
+P02S02,P02,Put_in_Tea,2,关系边.csv,原表标签待原图复核
+P02S03,P02,Soak_Tea,3,关系边.csv,原表标签待原图复核
+P02S04,P02,Pour_Tea,4,关系边.csv,原表标签待原图复核

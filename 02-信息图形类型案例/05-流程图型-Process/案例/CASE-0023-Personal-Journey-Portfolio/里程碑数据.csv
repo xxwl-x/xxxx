@@ -1,0 +1,6 @@
+milestone_id,label,year,route_order,source_ref,evidence_status
+M01,起始/个人经历起点,,1,基础数据集.csv,分析性路径节点
+M02,教育经历,,2,基础数据集.csv,年份及对应待核
+M03,专业能力,,3,基础数据集.csv,分析性路径节点
+M04,奖项/成果,,4,基础数据集.csv,年份及对应待核
+M05,目标/未来方向,,5,基础数据集.csv,分析性路径节点

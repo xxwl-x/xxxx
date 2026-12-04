@@ -1,0 +1,8 @@
+edge_id,process_id,from_step_id,to_step_id,source_ref,evidence_status
+E01,P01,P01S01,P01S02,关系边.csv,转录待原图复核
+E02,P01,P01S02,P01S03,关系边.csv,转录待原图复核
+E03,P01,P01S03,P01S04,关系边.csv,转录待原图复核
+E04,P01,P01S04,P01S05,关系边.csv,转录待原图复核
+E05,P02,P02S01,P02S02,关系边.csv,转录待原图复核
+E06,P02,P02S02,P02S03,关系边.csv,转录待原图复核
+E07,P02,P02S03,P02S04,关系边.csv,转录待原图复核

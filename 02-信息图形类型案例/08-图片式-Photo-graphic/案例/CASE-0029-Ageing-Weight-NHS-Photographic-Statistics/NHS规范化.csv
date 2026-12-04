@@ -1,0 +1,4 @@
+observation_id,metric,start_year,end_year,value,unit,source_ref,evidence_status
+N01,Total NHS staffing,1998,1998,583742,people,辅助数据.csv,图面转录未独立核验
+N02,Total NHS staffing,2008,2008,760886,people,辅助数据.csv,图面转录未独立核验
+N03,Total growth,1998,2008,30.3,%,辅助数据.csv,原图标注与计算一致

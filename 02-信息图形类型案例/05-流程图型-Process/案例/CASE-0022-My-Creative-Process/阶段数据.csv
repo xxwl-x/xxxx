@@ -1,0 +1,10 @@
+stage_id,stage_name,sequence_order,source_ref,evidence_status
+S01,THE STARTING POINT,1,基础数据集.csv,标题可辨顺序待核
+S02,THE TRIGGER,2,基础数据集.csv,标题可辨顺序待核
+S03,INVESTIGATION,3,基础数据集.csv,标题可辨顺序待核
+S04,RESEARCH,4,基础数据集.csv,标题可辨顺序待核
+S05,IDEATION,5,基础数据集.csv,标题可辨顺序待核
+S06,THE SOLUTION,6,基础数据集.csv,标题可辨顺序待核
+S07,MANIFESTO,7,基础数据集.csv,标题可辨顺序待核
+S08,THE HYPOTHESIS,8,基础数据集.csv,标题可辨顺序待核
+S09,THE LOST GUIDE FOR THE WANDERLUST TRAVELLER,9,基础数据集.csv,总结关联待核

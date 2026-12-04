@@ -1,0 +1,7 @@
+section_id,label,source_ref,evidence_status
+S01,ABOUT ME,基础数据集.csv,标题可辨
+S02,CONTACT,基础数据集.csv,仅栏目不录入私人信息
+S03,EDUCATION,基础数据集.csv,标题可辨
+S04,SPECIALTIES,基础数据集.csv,标题可辨
+S05,AWARDS,基础数据集.csv,标题可辨
+S06,TARGET,基础数据集.csv,标题可辨

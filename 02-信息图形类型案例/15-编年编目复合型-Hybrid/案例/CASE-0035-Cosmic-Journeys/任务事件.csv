@@ -1,0 +1,8 @@
+event_id,mission_name,destination_category,year,event_label,source_ref,evidence_status
+M04,Pioneer 10,Jupiter,1973,木星飞越,基础数据集.csv,原表转录待核
+M05,Galileo,Jupiter,1995,木星轨道探测,基础数据集.csv,原表转录待核
+M06,Juno,Jupiter,2016,计划抵达,基础数据集.csv,历史预测
+M07,Cassini,Saturn,2004,土星任务,基础数据集.csv,原表转录待核
+M08,Voyager 1,Outer planets,1977,发射,基础数据集.csv,原表转录待核
+M09,Voyager 2,Outer planets,1977,发射,基础数据集.csv,原表转录待核
+M10,New Horizons,Pluto,2015,冥王星飞越,基础数据集.csv,原表转录待核

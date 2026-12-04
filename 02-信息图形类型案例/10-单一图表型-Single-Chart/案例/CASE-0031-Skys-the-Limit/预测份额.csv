@@ -1,0 +1,3 @@
+module_id,region,reference_year,count_value,unit,source_ref,evidence_status
+M02,China,2020,56,buildings,图形模块.csv,历史预测非实际结果
+M02,Rest of world,2020,44,buildings,图形模块.csv,历史预测非实际结果

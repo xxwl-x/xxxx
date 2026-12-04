@@ -1,0 +1,11 @@
+term_id,label,term_type,source_ref,evidence_status
+D01,IDENTITY,keyword,基础数据集.csv,阶段归属待核
+D02,GLOBALIZATION,keyword,基础数据集.csv,阶段归属待核
+D03,MODERNIZATION,keyword,基础数据集.csv,阶段归属待核
+D04,CULTURE,keyword,基础数据集.csv,阶段归属待核
+D05,LOCALITY,keyword,基础数据集.csv,阶段归属待核
+D06,BRANDING,keyword,基础数据集.csv,阶段归属待核
+D07,THE GENERIC BROCHURE,direction,基础数据集.csv,阶段归属待核
+D08,THE INFOGRAPHIC,direction,基础数据集.csv,阶段归属待核
+D09,THE SKYLINE FRAMEWORK,direction,基础数据集.csv,阶段归属待核
+D10,TOKYO,direction,基础数据集.csv,阶段归属待核

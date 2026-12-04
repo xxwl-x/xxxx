@@ -1,0 +1,4 @@
+record_id,destination_category,collection_label,source_ref,evidence_status
+M01,Venus,Venus flyby missions,基础数据集.csv,集合非单个任务
+M02,Moon,Lunar missions,基础数据集.csv,集合非单个任务
+M03,Mars,Mars missions,基础数据集.csv,集合非单个任务
